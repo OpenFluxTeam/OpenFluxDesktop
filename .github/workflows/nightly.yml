@@ -116,7 +116,7 @@ jobs:
             platform: linux-x64
             tasks: ':desktopApp:createDistributable :desktopApp:packageDeb'
           - name: macOS Apple Silicon
-            runner: macos-14
+            runner: macos-15
             goos: darwin
             goarch: arm64
             resources: macos
