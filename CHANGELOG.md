@@ -3,6 +3,19 @@
 All notable changes to OpenFluxDesktop. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.15.0] - 2026-12-02 (OpenFluxTeam/OpenFluxDesktop)
+
+Core 0.18.0.
+
+### Added
+
+- **Transport routing panel & live diagnostics.** Added `manual`, `aggregate`, and `balancer` transport selection modes, per-transport ping, live speed telemetry, and built-in speed test.
+- **Automatic transport provisioning & verified connection sharing.**
+
+### Fixed
+
+- **Core transport reliability (Core 0.18.0):** fixed `cups.online` cursor-noise resilience, `telemost` 25 FPS VP8 inter-frame streaming, `boards` auth/error handling, WAN speed-probe sizing, and Mail.ru document creation timing.
+
 ## [3.14.1] - 2026-10-26 (OpenFluxTeam/OpenFluxDesktop)
 
 Core 0.15.1 / node-v1.8.1: the clients are back on the core's `main`. Core 0.16.0 / node-v1.8.2 (FluxFast) is no longer used by the suite; nodes need nothing new, and no client writes a config that starts the carrier.
