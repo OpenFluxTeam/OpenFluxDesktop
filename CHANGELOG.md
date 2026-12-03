@@ -3,6 +3,19 @@
 All notable changes to OpenFluxDesktop. Format loosely follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.15.1] - 2026-12-03 (OpenFluxTeam/OpenFluxDesktop)
+
+### Changed
+
+- Unified transport selection and settings in the client and exit-node editors.
+- Added a compact window title bar and removed visible keyboard shortcut hints.
+- Improved connection status, key import, and navigation.
+
+### Fixed
+
+- Fixed automatic creation of Yandex documents, Telemost meetings, and Mail.ru documents. The editor now shows progress and service errors, including Yandex Boards access errors.
+- Prevented repeated browser verification requests from reopening the same dialog immediately.
+
 ## [3.15.0] - 2026-12-02 (OpenFluxTeam/OpenFluxDesktop)
 
 Core 0.18.0.
